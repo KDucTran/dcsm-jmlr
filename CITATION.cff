@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Drawdown-Constrained Sequential Mixing for Large Language Models"
+message: "If you use this software or replication package, please cite the accompanying manuscript."
+type: software
+authors:
+  - given-names: "Kim Duc"
+    family-names: "Tran"
+    email: "ductk@donga.edu.vn"
+    affiliation: "Dong A University; Univ. Lille, ENSAIT, ULR 2461 - GEMTEX"
+  - given-names: "Kim Phuc"
+    family-names: "Tran"
+    email: "kim-phuc.tran@ensait.fr"
+    affiliation: "Univ. Lille, ENSAIT, ULR 2461 - GEMTEX; Dong A University"
+repository-code: "https://github.com/kimphuctran/dcsm-jmlr"
+url: "https://github.com/kimphuctran/dcsm-jmlr"
+license: MIT
+keywords:
+  - online learning
+  - log loss
+  - drawdown
+  - Bayesian mixtures
+  - large language models

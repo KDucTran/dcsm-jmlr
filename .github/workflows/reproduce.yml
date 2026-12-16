@@ -1,0 +1,41 @@
+name: Reproduce Results and Build Manuscript
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies and TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends g++ texlive-latex-base texlive-latex-extra texlive-fonts-recommended texlive-pictures
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Verify repository SHA256SUMS manifest
+        run: python reproduce.py --verify
+
+      - name: Run full offline replication (47 CSVs + 5 figures)
+        run: python reproduce.py --output ci_replication
+
+      - name: Compile JMLR LaTeX manuscript
+        working-directory: manuscript
+        run: |
+          pdflatex -interaction=nonstopmode -halt-on-error DCSM_JMLR.tex
+          bibtex DCSM_JMLR
+          pdflatex -interaction=nonstopmode -halt-on-error DCSM_JMLR.tex
+          pdflatex -interaction=nonstopmode -halt-on-error DCSM_JMLR.tex

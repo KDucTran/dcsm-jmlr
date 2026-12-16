@@ -1,0 +1,98 @@
+{
+  "eng_fit.txt": {
+    "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+    "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d"
+  },
+  "eng_test.txt": {
+    "url": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+    "sha256": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631"
+  },
+  "fr_fit.txt": {
+    "url": "https://www.gutenberg.org/cache/epub/800/pg800.txt",
+    "sha256": "bd89ef4c406ae063a1eeba2ec0689532e8c83ecfb1fce742cdd22bc47cb888da"
+  },
+  "fr_test.txt": {
+    "url": "https://www.gutenberg.org/cache/epub/13846/pg13846.txt",
+    "sha256": "4e3c7f3329d591408dca1ebe0818cd900622dcf6d090e16240bf0bbfac07370c"
+  },
+  "train.jsonl": {
+    "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/train.jsonl",
+    "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+  },
+  "test.jsonl": {
+    "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  "ast.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/ast.py",
+    "sha256": "d16626aa5c054bcc45221e56f84e55051b046caf0f8be1fe4902ea71534fb735"
+  },
+  "argparse.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/argparse.py",
+    "sha256": "7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30"
+  },
+  "pathlib.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/pathlib.py",
+    "sha256": "10ba48ae8063cfe7589436041d0d4628c05f427c7709cf8e75e486f8930cc32c"
+  },
+  "datetime.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/datetime.py",
+    "sha256": "ef20dc6b3554cd585dddffdc573f1f9a7a54c522f2a3fb4576c44edbb1e14238"
+  },
+  "statistics.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/statistics.py",
+    "sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6"
+  },
+  "textwrap.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/textwrap.py",
+    "sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c"
+  },
+  "tarfile.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/tarfile.py",
+    "sha256": "b133c7b6da239f816541ca9487ada8afdd13068aac0db94c984a5affac41dc58"
+  },
+  "subprocess.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/subprocess.py",
+    "sha256": "baa9f9138d8d20df6284f67e7d2e790f847f65e2c5370de322d54cccd737f2d9"
+  },
+  "pickle.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/pickle.py",
+    "sha256": "7e3447b6d993a6306a7893fd2fba916010ed79f8e09ceb56158a550fa8099a14"
+  },
+  "dataclasses.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/dataclasses.py",
+    "sha256": "d242aea5fcf6408b1c1f622442f88f68b9526ce1f8bd2890d74a144677c427d9"
+  },
+  "pydoc.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/pydoc.py",
+    "sha256": "eaff7a02820dcde3d1ed4232bd4f0bd9727439a820dc5ea57a0d3cabbfe91dfe"
+  },
+  "inspect.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/inspect.py",
+    "sha256": "815b8852e025d41e51392988294d7d35797b2ddf9f8dd84655c842db58c1d1a4"
+  },
+  "random.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/random.py",
+    "sha256": "0693d4ded36916f5b07d6c395cc331dbf1011bb70e90daaa29eaa32490a09425"
+  },
+  "shutil.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/shutil.py",
+    "sha256": "f9f0102a9ed087271f914d74b07866464d3e716afe9ee10760a5eb90f7db0f33"
+  },
+  "functools.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/functools.py",
+    "sha256": "d73bbd827e37b475a2b808f3d4dcc3753a914ea6e6c3c3bb847b4c8decde0146"
+  },
+  "configparser.py.txt": {
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.8/Lib/configparser.py",
+    "sha256": "8d822edd41d1085e0c697f1926f3f98e5c7889b4072361ae88726464b37f6460"
+  },
+  "tokenizer.json": {
+    "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct/resolve/main/tokenizer.json",
+    "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+  },
+  "squad.json": {
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json",
+    "sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+  }
+}

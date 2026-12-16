@@ -1,0 +1,38 @@
+# Virtual environments & Python bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+
+# Replication working outputs
+replication/
+quick_run/
+ci_replication/
+fresh/
+rebuilt/
+gpu_run/
+local-cache/
+
+# External corpora & pretrained model checkpoints
+corpus/
+corpora/
+small/
+large/
+model.gguf
+*.gguf
+*.safetensors
+
+# LaTeX build temporaries
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS metadata
+.DS_Store
+Thumbs.db
