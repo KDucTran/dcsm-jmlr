@@ -27,12 +27,6 @@ dcsm-jmlr/
 ├── LICENSE                        # MIT License (code) and CC-BY 4.0 (manuscript/figures)
 ├── SHA256SUMS                     # File integrity manifest checked by `reproduce.py --verify`
 ├── push_to_github.sh              # Helper script to publish local commits to a GitHub remote
-├── manuscript/
-│   ├── DCSM_JMLR.tex              # Main LaTeX manuscript (6 sections, TikZ Figure 1)
-│   ├── DCSM_JMLR.bib              # Verified BibTeX database (45 references)
-│   ├── DCSM_JMLR.bbl              # Compiled bibliography for standalone TeX builds
-│   ├── jmlr2e.sty                 # Official JMLR style package
-│   └── figures/                   # Empirical vector PDF figures (Figures 2--6)
 └── code/
     ├── README.md                  # Detailed protocol notes and optional raw-corpus rebuilds
     ├── main/                      # Core online predictors, theorem verifiers, 131k trigram & 1.7B runs
